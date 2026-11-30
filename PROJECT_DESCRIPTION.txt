@@ -1,0 +1,3 @@
+TITLE: InboxPilot: AI-Assisted Email Triage and Approval-Based Follow-Up
+
+An AI-assisted email triage prototype that flags overdue or unanswered threads, prioritizes actionable messages, excludes newsletters and routine notifications, and presents concise summaries with editable personalized reply suggestions. Every response remains under human review; the demo never sends email or saves Gmail drafts.
